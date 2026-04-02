@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shoe Store</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Welcome to Shoe Store 🛍️</h1>
+    <ul>
+        {% for p in products %}
+        <li>
+            <a href="/product/{{ p.name }}">{{ p.name }}</a> - {{ p.price }}
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
